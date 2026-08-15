@@ -1,3 +1,5 @@
+
+
 # 21st Solution for BirdCLEF 2021 - Birdcall Identification
 This repository is forked from [@pudae](https://www.kaggle.com/pudae81)'s 
 repository [here](https://github.com/pudae/kaggle-understanding-clouds).
@@ -14,6 +16,7 @@ chmod 600 docker/kaggle.json
 
 # Create Docker container and execute
 ./bin/docker.sh
+# Jupyter Notebook will be accessible at http://localhost:8899
 
 # --------- inside container ---------
 # download data
